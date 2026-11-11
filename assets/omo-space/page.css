@@ -38,7 +38,10 @@
 .space-work { display: grid; grid-template-columns: minmax(0, .9fr) minmax(0, 1.1fr); align-items: center; gap: 2.5rem; }
 .space-work-copy > p:not(.space-eyebrow) { color: var(--text-2); }
 .space-build { display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; }
-.space-build > div:last-child { color: var(--text-2); padding-top: 1.7rem; }
+.space-build > div:nth-child(2) { color: var(--text-2); padding-top: 1.7rem; }
+.space-gallery { grid-column: 1 / -1; display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem 1.5rem; margin-top: 1rem; }
+.space-page .space-gallery img { aspect-ratio: 16 / 9; }
+.space-gallery-note { grid-column: 1 / -1; font-family: var(--font-mono); font-size: .59rem; color: var(--text-2); margin: 0; }
 .space-evidence { display: flex; align-items: center; gap: 2rem; border-top: 1px solid var(--border); padding: 1.6rem 0; }
 .space-evidence > div { flex: 1; }
 .space-evidence > div > p:last-child { margin: 0; font-size: 1rem; color: var(--text-2); max-width: 43rem; }
@@ -94,7 +97,8 @@
   .space-problem h2 br, .space-build h2 br { display: none; }
   .space-place-layout, .space-work { grid-template-columns: 1fr; gap: 1.4rem; }
   .space-page .space-place-layout img { aspect-ratio: 16 / 10; }
-  .space-build > div:last-child { padding-top: 0; }
+  .space-build > div:nth-child(2) { padding-top: 0; }
+  .space-gallery { grid-template-columns: 1fr; gap: 1.2rem; margin-top: .5rem; }
   .space-evidence { display: block; padding: 1.5rem 0; }
   .space-evidence > a { margin-top: .7rem; max-width: none; }
   .space-page .aq-box pre { font-size: .68rem; }
